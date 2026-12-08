@@ -1,0 +1,7 @@
+.{
+    .name = .rlib,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .paths = .{""},
+    .fingerprint = 0xb63c55d516a3a5c8,
+}
